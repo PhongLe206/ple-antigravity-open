@@ -1,0 +1,13 @@
+---
+name: agk-ghpm
+description: "Track GitHub milestones, issues and project boards"
+category: engineering
+keywords: ["ghpm"]
+---
+# Track GitHub milestones, issues and project boards
+
+Read issue numbers, milestones and current project fields with read-only access first. Map actionable work to owners and a definition of done. Prepare a diff of proposed field changes.
+
+## Verify the result
+
+Check board counts against the issue list and re-read changed items after an authorized update. Leave closed items closed unless reopening was requested.

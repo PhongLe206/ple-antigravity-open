@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["schemaVersion", "platform", "profile", "paths", "privacyBlock"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "platform": { "enum": ["local", "antigravity"] },
+    "profile": {
+      "enum": ["core", "full", "custom", "frontend", "backend", "fullstack", "research", "design", "devops"]
+    },
+    "scope": { "enum": ["workspace", "user"] },
+    "privacyBlock": { "const": true },
+    "paths": {
+      "type": "object",
+      "required": ["plans", "docs"],
+      "additionalProperties": false,
+      "properties": {
+        "plans": { "type": "string", "pattern": "^[a-zA-Z0-9_-]+$" },
+        "docs": { "type": "string", "pattern": "^[a-zA-Z0-9_-]+$" }
+      }
+    },
+    "enabled": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^agk-[a-z0-9-]+$" }
+    },
+    "disabled": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^agk-[a-z0-9-]+$" }
+    },
+    "hooks": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "telemetry": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "retentionDays": { "type": "integer", "minimum": 1, "maximum": 365 }
+      }
+    },
+    "trustedKeys": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+# Skill catalog
+
+- [agk-agent-browser](../catalog/skills/agk-agent-browser/SKILL.md) — Navigate a site and verify a browser task
+- [agk-agentize](../catalog/skills/agk-agentize/SKILL.md) — Turn a repeated operation into a reusable agent
+- [agk-ask](../catalog/skills/agk-ask/SKILL.md) — Answer a question about how a project works
+- [agk-autoresearch](../catalog/skills/agk-autoresearch/SKILL.md) — Run a bounded series of experiments
+- [agk-backend-development](../catalog/skills/agk-backend-development/SKILL.md) — Build REST API endpoints, NestJS services and JWT auth
+- [agk-better-auth](../catalog/skills/agk-better-auth/SKILL.md) — Configure Better Auth sessions and providers
+- [agk-bootstrap](../catalog/skills/agk-bootstrap/SKILL.md) — Start a new project and choose its technology stack
+- [agk-brainstorm](../catalog/skills/agk-brainstorm/SKILL.md) — Compare design alternatives under constraints
+- [agk-chrome-profile](../catalog/skills/agk-chrome-profile/SKILL.md) — Manage isolated browser profiles for QA
+- [agk-code-review](../catalog/skills/agk-code-review/SKILL.md) — Review a pending diff for regressions and missing coverage
+- [agk-coding-level](../catalog/skills/agk-coding-level/SKILL.md) — Adapt an explanation to a reader's experience
+- [agk-context-engineering](../catalog/skills/agk-context-engineering/SKILL.md) — Reduce context and token consumption in long tasks
+- [agk-cook](../catalog/skills/agk-cook/SKILL.md) — Implement a feature or refactor an existing workflow
+- [agk-databases](../catalog/skills/agk-databases/SKILL.md) — Design PostgreSQL schema, migrations and indexes
+- [agk-debug](../catalog/skills/agk-debug/SKILL.md) — Trace a failure, async stack or memory leak with DevTools
+- [agk-deploy](../catalog/skills/agk-deploy/SKILL.md) — Prepare a service deployment and recovery plan
+- [agk-devops](../catalog/skills/agk-devops/SKILL.md) — Operate infrastructure, containers and delivery pipelines
+- [agk-docs](../catalog/skills/agk-docs/SKILL.md) — Update project documentation and resolve inconsistencies
+- [agk-docs-seeker](../catalog/skills/agk-docs-seeker/SKILL.md) — Locate a library API reference using llms.txt or Context7
+- [agk-find-skills](../catalog/skills/agk-find-skills/SKILL.md) — Discover capabilities in the local skill catalog
+- [agk-fix](../catalog/skills/agk-fix/SKILL.md) — Fix a type error, lint issue or runtime build failure
+- [agk-frontend-development](../catalog/skills/agk-frontend-development/SKILL.md) — Build React frontend components with Suspense and routing
+- [agk-ghpm](../catalog/skills/agk-ghpm/SKILL.md) — Track GitHub milestones, issues and project boards
+- [agk-git](../catalog/skills/agk-git/SKILL.md) — Inspect changes and create a focused commit
+- [agk-gkg](../catalog/skills/agk-gkg/SKILL.md) — Query a code knowledge graph for dependency impact
+- [agk-google-adk-python](../catalog/skills/agk-google-adk-python/SKILL.md) — Build a Python agent with Google ADK
+- [agk-graphify](../catalog/skills/agk-graphify/SKILL.md) — Build a navigable map of source files and imports
+- [agk-llms](../catalog/skills/agk-llms/SKILL.md) — Generate an llms.txt documentation index
+- [agk-loop](../catalog/skills/agk-loop/SKILL.md) — Repeat a check until a defined outcome
+- [agk-mcp-builder](../catalog/skills/agk-mcp-builder/SKILL.md) — Design and test a Model Context Protocol service
+- [agk-mintlify](../catalog/skills/agk-mintlify/SKILL.md) — Maintain Mintlify MDX navigation, docs.json and OpenAPI pages
+- [agk-mobile-development](../catalog/skills/agk-mobile-development/SKILL.md) — Implement an accessible mobile application flow
+- [agk-payment-integration](../catalog/skills/agk-payment-integration/SKILL.md) — Integrate checkout and verified payment notifications
+- [agk-plan](../catalog/skills/agk-plan/SKILL.md) — Plan implementation phases, architecture and a roadmap
+- [agk-plans-kanban](../catalog/skills/agk-plans-kanban/SKILL.md) — Visualize project plans and phase status
+- [agk-predict](../catalog/skills/agk-predict/SKILL.md) — Estimate delivery risk and likely completion dates
+- [agk-problem-solving](../catalog/skills/agk-problem-solving/SKILL.md) — Break a difficult problem into falsifiable questions
+- [agk-project-management](../catalog/skills/agk-project-management/SKILL.md) — Coordinate scope, owners and milestones
+- [agk-project-organization](../catalog/skills/agk-project-organization/SKILL.md) — Organize a codebase and its supporting files
+- [agk-react-best-practices](../catalog/skills/agk-react-best-practices/SKILL.md) — Optimize React performance and bundle size
+- [agk-repomix](../catalog/skills/agk-repomix/SKILL.md) — Pack a repository into an XML snapshot with Repomix
+- [agk-research](../catalog/skills/agk-research/SKILL.md) — Investigate an engineering decision using primary sources
+- [agk-retro](../catalog/skills/agk-retro/SKILL.md) — Facilitate a retrospective from project evidence
+- [agk-review-pr](../catalog/skills/agk-review-pr/SKILL.md) — Review a pull request for quality and security
+- [agk-scenario](../catalog/skills/agk-scenario/SKILL.md) — Generate an edge case matrix across risk dimensions
+- [agk-scout](../catalog/skills/agk-scout/SKILL.md) — Search repository modules and discover files quickly
+- [agk-security](../catalog/skills/agk-security/SKILL.md) — Review defensive controls and trust boundaries
+- [agk-security-scan](../catalog/skills/agk-security-scan/SKILL.md) — Audit local code for OWASP risks and exposed secrets
+- [agk-sequential-thinking](../catalog/skills/agk-sequential-thinking/SKILL.md) — Structure a multi-step decision with checkpoints
+- [agk-ship](../catalog/skills/agk-ship/SKILL.md) — Prepare a commit, PR, merge and release
+- [agk-shopify](../catalog/skills/agk-shopify/SKILL.md) — Build a Shopify theme or app feature
+- [agk-skill-creator](../catalog/skills/agk-skill-creator/SKILL.md) — Create, evaluate and refine a reusable skill
+- [agk-team](../catalog/skills/agk-team/SKILL.md) — Orchestrate parallel agent teams for research or implementation
+- [agk-test](../catalog/skills/agk-test/SKILL.md) — Run unit, integration and end-to-end tests and measure coverage
+- [agk-use-mcp](../catalog/skills/agk-use-mcp/SKILL.md) — Connect to a Model Context Protocol server
+- [agk-vibe](../catalog/skills/agk-vibe/SKILL.md) — Coordinate a full worktree, implementation, CI and PR pipeline
+- [agk-watzup](../catalog/skills/agk-watzup/SKILL.md) — Summarize branch progress, worktrees and unfinished plans
+- [agk-web-frameworks](../catalog/skills/agk-web-frameworks/SKILL.md) — Set up Next.js, server rendering or a monorepo
+- [agk-web-testing](../catalog/skills/agk-web-testing/SKILL.md) — Run Playwright web tests, visual regression and a11y checks
+- [agk-worktree](../catalog/skills/agk-worktree/SKILL.md) — Manage isolated Git working trees
+- [agk-xia](../catalog/skills/agk-xia/SKILL.md) — Survey the current project and suggest an actionable handoff
+- [agk-ai-artist](../catalog/skills/agk-ai-artist/SKILL.md) — Prepare a visual brief and generate original artwork
+- [agk-ai-multimodal](../catalog/skills/agk-ai-multimodal/SKILL.md) — Analyze mixed images, audio, documents and video
+- [agk-copywriting](../catalog/skills/agk-copywriting/SKILL.md) — Write product copy for a specific audience and channel
+- [agk-cti-expert](../catalog/skills/agk-cti-expert/SKILL.md) — Write a defensive cyber threat intelligence brief
+- [agk-design](../catalog/skills/agk-design/SKILL.md) — Create a coherent brand and visual identity system
+- [agk-docx](../catalog/skills/agk-docx/SKILL.md) — Create, extract, edit and validate Word documents
+- [agk-excalidraw](../catalog/skills/agk-excalidraw/SKILL.md) — Create an editable Excalidraw diagram
+- [agk-frontend-design](../catalog/skills/agk-frontend-design/SKILL.md) — Design a responsive interface from a user flow
+- [agk-html-video](../catalog/skills/agk-html-video/SKILL.md) — Compose a deterministic HTML animation for export
+- [agk-journal](../catalog/skills/agk-journal/SKILL.md) — Record a project decision or incident
+- [agk-markdown-novel-viewer](../catalog/skills/agk-markdown-novel-viewer/SKILL.md) — Preview long Markdown as a readable local book
+- [agk-media-processing](../catalog/skills/agk-media-processing/SKILL.md) — Convert, resize, crop and optimize local media
+- [agk-mermaidjs-v11](../catalog/skills/agk-mermaidjs-v11/SKILL.md) — Create Mermaid v11 flow, sequence and state diagrams
+- [agk-pdf](../catalog/skills/agk-pdf/SKILL.md) — Create and inspect PDF pages, merge files, fill forms and export images
+- [agk-pptx](../catalog/skills/agk-pptx/SKILL.md) — Build and edit PowerPoint slides and inspect slide order
+- [agk-preview](../catalog/skills/agk-preview/SKILL.md) — Preview a change locally and communicate its effect
+- [agk-remotion](../catalog/skills/agk-remotion/SKILL.md) — Render a React composition with Remotion
+- [agk-shader](../catalog/skills/agk-shader/SKILL.md) — Implement and profile a GPU shader
+- [agk-show-off](../catalog/skills/agk-show-off/SKILL.md) — Capture a concise product walkthrough
+- [agk-stitch](../catalog/skills/agk-stitch/SKILL.md) — Turn a design brief into a Stitch screen and export
+- [agk-tanstack](../catalog/skills/agk-tanstack/SKILL.md) — Integrate TanStack Query, Router or Table
+- [agk-tech-graph](../catalog/skills/agk-tech-graph/SKILL.md) — Draw a technical architecture or dependency graph
+- [agk-threejs](../catalog/skills/agk-threejs/SKILL.md) — Build an interactive Three.js scene
+- [agk-ui-styling](../catalog/skills/agk-ui-styling/SKILL.md) — Style accessible shadcn/ui, Radix and Tailwind components
+- [agk-ui-ux-pro-max](../catalog/skills/agk-ui-ux-pro-max/SKILL.md) — Design UI/UX color, typography and responsive layout systems
+- [agk-web-design-guidelines](../catalog/skills/agk-web-design-guidelines/SKILL.md) — Audit web accessibility, UX and interface guidelines
+- [agk-xlsx](../catalog/skills/agk-xlsx/SKILL.md) — Create and inspect Excel workbooks, edit cells and recalculate formulas

@@ -1,0 +1,41 @@
+[
+  { "id": "T01", "domain": "coding", "prompt": "Implement REST API backend endpoints with NestJS and JWT auth", "expectedFullSkill": "agk-backend-development", "expectedCoreSkill": "agk-cook" },
+  { "id": "T02", "domain": "coding", "prompt": "Build React frontend component with Suspense and TanStack Router", "expectedFullSkill": "agk-frontend-development", "expectedCoreSkill": "agk-cook" },
+  { "id": "T03", "domain": "coding", "prompt": "Design PostgreSQL database schema and migration indexes", "expectedFullSkill": "agk-databases", "expectedCoreSkill": "agk-cook" },
+
+  { "id": "T04", "domain": "debugging", "prompt": "Debug root cause of failing async test and trace call stack", "expectedFullSkill": "agk-debug", "expectedCoreSkill": "agk-debug" },
+  { "id": "T05", "domain": "debugging", "prompt": "Fix type error, lint issues, and runtime failure in build", "expectedFullSkill": "agk-fix", "expectedCoreSkill": "agk-debug" },
+  { "id": "T06", "domain": "debugging", "prompt": "Investigate Chrome DevTools console error and memory leak debug", "expectedFullSkill": "agk-debug", "expectedCoreSkill": "agk-debug" },
+
+  { "id": "T07", "domain": "planning", "prompt": "Plan implementation architecture and phase roadmap before coding", "expectedFullSkill": "agk-plan", "expectedCoreSkill": "agk-plan" },
+  { "id": "T08", "domain": "planning", "prompt": "Create step-by-step feature implementation plan with phases", "expectedFullSkill": "agk-plan", "expectedCoreSkill": "agk-plan" },
+  { "id": "T09", "domain": "planning", "prompt": "Bootstrap new project with planning, tech stack, and design", "expectedFullSkill": "agk-bootstrap", "expectedCoreSkill": "agk-plan" },
+
+  { "id": "T10", "domain": "code-review", "prompt": "Perform evidence-based code review on pending diff for regressions", "expectedFullSkill": "agk-code-review", "expectedCoreSkill": "agk-code-review" },
+  { "id": "T11", "domain": "code-review", "prompt": "Review pull request changes and audit security quality standards", "expectedFullSkill": "agk-review-pr", "expectedCoreSkill": "agk-code-review" },
+  { "id": "T12", "domain": "code-review", "prompt": "Audit codebase for OWASP vulnerabilities and hardcoded secrets", "expectedFullSkill": "agk-security-scan", "expectedCoreSkill": "agk-code-review" },
+
+  { "id": "T13", "domain": "documentation", "prompt": "Update project docs and summarize documentation consistency", "expectedFullSkill": "agk-docs", "expectedCoreSkill": "agk-scout" },
+  { "id": "T14", "domain": "documentation", "prompt": "Maintain Mintlify MDX navigation and docs.json OpenAPI docs", "expectedFullSkill": "agk-mintlify", "expectedCoreSkill": "agk-scout" },
+  { "id": "T15", "domain": "documentation", "prompt": "Fetch library API reference documentation via context7 llms.txt", "expectedFullSkill": "agk-docs-seeker", "expectedCoreSkill": "agk-scout" },
+
+  { "id": "T16", "domain": "testing", "prompt": "Run unit integration e2e test suite and verify coverage", "expectedFullSkill": "agk-test", "expectedCoreSkill": "agk-test" },
+  { "id": "T17", "domain": "testing", "prompt": "Automate Playwright web testing visual regression and a11y", "expectedFullSkill": "agk-web-testing", "expectedCoreSkill": "agk-test" },
+  { "id": "T18", "domain": "testing", "prompt": "Generate exhaustive edge case scenario test matrix across risk dimensions", "expectedFullSkill": "agk-scenario", "expectedCoreSkill": "agk-test" },
+
+  { "id": "T19", "domain": "refactoring", "prompt": "Refactor React components for performance and bundle optimization", "expectedFullSkill": "agk-react-best-practices", "expectedCoreSkill": "agk-code-review" },
+  { "id": "T20", "domain": "refactoring", "prompt": "Implement feature refactor with clean structured cook workflow", "expectedFullSkill": "agk-cook", "expectedCoreSkill": "agk-cook" },
+  { "id": "T21", "domain": "refactoring", "prompt": "Optimize token consumption and context engineering memory systems", "expectedFullSkill": "agk-context-engineering", "expectedCoreSkill": "agk-code-review" },
+
+  { "id": "T22", "domain": "project-analysis", "prompt": "Scout fast file discovery and search repository modules", "expectedFullSkill": "agk-scout", "expectedCoreSkill": "agk-scout" },
+  { "id": "T23", "domain": "project-analysis", "prompt": "Pack repository into XML snapshot with repomix for codebase analysis", "expectedFullSkill": "agk-repomix", "expectedCoreSkill": "agk-scout" },
+  { "id": "T24", "domain": "project-analysis", "prompt": "Analyze git branch progress, worktrees, and unfinished plans with watzup", "expectedFullSkill": "agk-watzup", "expectedCoreSkill": "agk-scout" },
+
+  { "id": "T25", "domain": "ui-ux", "prompt": "Design UI/UX color system, typography, and Tailwind responsive layout", "expectedFullSkill": "agk-ui-ux-pro-max", "expectedCoreSkill": "agk-cook" },
+  { "id": "T26", "domain": "ui-ux", "prompt": "Style accessible components using shadcn/ui Radix and Tailwind CSS", "expectedFullSkill": "agk-ui-styling", "expectedCoreSkill": "agk-cook" },
+  { "id": "T27", "domain": "ui-ux", "prompt": "Audit web UI accessibility and Web Interface Guidelines UX", "expectedFullSkill": "agk-web-design-guidelines", "expectedCoreSkill": "agk-code-review" },
+
+  { "id": "T28", "domain": "multi-step-workflow", "prompt": "Orchestrate agent teams for parallel research and implementation", "expectedFullSkill": "agk-team", "expectedCoreSkill": "agk-plan" },
+  { "id": "T29", "domain": "multi-step-workflow", "prompt": "Run full pipeline worktree cook test ship PR and CI merge", "expectedFullSkill": "agk-vibe", "expectedCoreSkill": "agk-cook" },
+  { "id": "T30", "domain": "multi-step-workflow", "prompt": "Merge target branch run tests review journal commit and ship PR", "expectedFullSkill": "agk-ship", "expectedCoreSkill": "agk-test" }
+]

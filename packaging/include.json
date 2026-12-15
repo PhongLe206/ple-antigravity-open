@@ -1,0 +1,25 @@
+{
+  "files": [
+    "manifest.json",
+    "package.json",
+    "package-lock.json",
+    "runtime-lock.json",
+    ".nvmrc",
+    ".python-version",
+    "README.md",
+    "CHANGELOG.md",
+    "NOTICE.md"
+  ],
+  "roots": [
+    "catalog",
+    "core",
+    "bin",
+    "adapters",
+    "schemas",
+    "installers",
+    "dashboard",
+    "docs"
+  ],
+  "exclude": [],
+  "excludeDirs": []
+}

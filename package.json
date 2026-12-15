@@ -1,0 +1,27 @@
+{
+  "name": "ple-antigravity-open",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.24.0"
+  },
+  "packageManager": "npm@11.21.3",
+  "bin": {
+    "agk": "bin/agk.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "scope": "node tools/check-scope.mjs"
+  },
+  "dependencies": {
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@iarna/toml": "2.2.5",
+    "jsonc-parser": "3.3.1"
+  },
+  "displayName": "Ple Antigravity Open",
+  "maintainers": ["PhongLe206 (https://github.com/PhongLe206)"],
+  "homepage": "https://github.com/PhongLe206/ple-antigravity-open"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "query": "Create a reusable skill",
+    "should_trigger": true
+  },
+  {
+    "query": "Evaluate a skill",
+    "should_trigger": true
+  },
+  {
+    "query": "Organize notes",
+    "should_trigger": false
+  },
+  {
+    "query": "Refine a chart",
+    "should_trigger": false
+  }
+]

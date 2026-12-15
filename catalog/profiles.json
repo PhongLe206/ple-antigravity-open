@@ -1,0 +1,155 @@
+{
+  "core": {
+    "description": "Minimal 6-skill core workflow optimizing customization token budget",
+    "skills": [
+      "agk-plan",
+      "agk-cook",
+      "agk-debug",
+      "agk-test",
+      "agk-code-review",
+      "agk-scout"
+    ]
+  },
+  "full": {
+    "description": "All 88 catalog skills enabled",
+    "skills": "*"
+  },
+  "custom": {
+    "description": "Start empty and select explicit skills via enabled/disabled lists",
+    "skills": []
+  },
+  "frontend": {
+    "description": "Frontend engineering, UI/UX design systems, React/Next.js, Three.js, and web testing",
+    "skills": [
+      "agk-plan",
+      "agk-cook",
+      "agk-debug",
+      "agk-test",
+      "agk-code-review",
+      "agk-scout",
+      "agk-frontend-design",
+      "agk-frontend-development",
+      "agk-react-best-practices",
+      "agk-ui-styling",
+      "agk-ui-ux-pro-max",
+      "agk-web-design-guidelines",
+      "agk-web-frameworks",
+      "agk-web-testing",
+      "agk-stitch",
+      "agk-tanstack",
+      "agk-threejs",
+      "agk-shader",
+      "agk-agent-browser",
+      "agk-chrome-profile"
+    ]
+  },
+  "backend": {
+    "description": "Backend APIs, auth, databases, payments, MCP servers, and security",
+    "skills": [
+      "agk-plan",
+      "agk-cook",
+      "agk-debug",
+      "agk-test",
+      "agk-code-review",
+      "agk-scout",
+      "agk-backend-development",
+      "agk-better-auth",
+      "agk-databases",
+      "agk-payment-integration",
+      "agk-mcp-builder",
+      "agk-use-mcp",
+      "agk-security",
+      "agk-security-scan",
+      "agk-google-adk-python"
+    ]
+  },
+  "fullstack": {
+    "description": "Combined core, frontend, backend, git/shipping, and testing suite",
+    "skills": [
+      "agk-plan",
+      "agk-cook",
+      "agk-debug",
+      "agk-test",
+      "agk-code-review",
+      "agk-scout",
+      "agk-fix",
+      "agk-bootstrap",
+      "agk-frontend-design",
+      "agk-frontend-development",
+      "agk-react-best-practices",
+      "agk-ui-styling",
+      "agk-ui-ux-pro-max",
+      "agk-web-frameworks",
+      "agk-web-testing",
+      "agk-backend-development",
+      "agk-better-auth",
+      "agk-databases",
+      "agk-git",
+      "agk-worktree",
+      "agk-ship",
+      "agk-review-pr",
+      "agk-security-scan",
+      "agk-docs"
+    ]
+  },
+  "research": {
+    "description": "Technical research, brainstorming, codebase graphing, docs seeking, and OSINT analysis",
+    "skills": [
+      "agk-plan",
+      "agk-scout",
+      "agk-research",
+      "agk-brainstorm",
+      "agk-ask",
+      "agk-docs-seeker",
+      "agk-repomix",
+      "agk-graphify",
+      "agk-gkg",
+      "agk-sequential-thinking",
+      "agk-problem-solving",
+      "agk-context-engineering",
+      "agk-cti-expert",
+      "agk-pdf",
+      "agk-docx"
+    ]
+  },
+  "design": {
+    "description": "Brand identity, visual diagrams, video, presentations, and multimedia workflows",
+    "skills": [
+      "agk-plan",
+      "agk-design",
+      "agk-ai-artist",
+      "agk-ai-multimodal",
+      "agk-excalidraw",
+      "agk-mermaidjs-v11",
+      "agk-tech-graph",
+      "agk-media-processing",
+      "agk-remotion",
+      "agk-html-video",
+      "agk-show-off",
+      "agk-pptx",
+      "agk-ui-ux-pro-max",
+      "agk-copywriting",
+      "agk-preview"
+    ]
+  },
+  "devops": {
+    "description": "Deployment, cloud infrastructure, git automation, CI/PR review, and project hygiene",
+    "skills": [
+      "agk-plan",
+      "agk-debug",
+      "agk-test",
+      "agk-scout",
+      "agk-deploy",
+      "agk-devops",
+      "agk-git",
+      "agk-worktree",
+      "agk-ship",
+      "agk-review-pr",
+      "agk-ghpm",
+      "agk-security",
+      "agk-security-scan",
+      "agk-watzup",
+      "agk-retro"
+    ]
+  }
+}

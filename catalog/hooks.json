@@ -1,0 +1,96 @@
+{
+  "agk-session-init": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./scripts/hooks/session-start.cjs",
+        "timeout": 5
+      }
+    ]
+  },
+  "agk-file-policy": {
+    "PreToolUse": [
+      {
+        "matcher": "^(read_file|write_file|edit_file|view_file|write_to_file|replace_file_content|multi_replace_file_content|run_command)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./scripts/hooks/privacy-guard.cjs",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "^(read_file|view_file|grep_search|find_by_name|list_dir|run_command)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./scripts/hooks/scout-block.cjs",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "^(write_file|write_to_file)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./scripts/hooks/file-guard.cjs",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "^(invoke_subagent|swarm)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./scripts/hooks/subagent-context.cjs",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "agk-plan-format": {
+    "PostToolUse": [
+      {
+        "matcher": "^(write_file|edit_file|write_to_file|replace_file_content|multi_replace_file_content)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./scripts/hooks/post-tool-use.cjs",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "agk-pre-invocation": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/hooks/pre-invocation.cjs",
+        "timeout": 5
+      }
+    ]
+  },
+  "agk-post-invocation": {
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/hooks/post-invocation.cjs",
+        "timeout": 5
+      }
+    ]
+  },
+  "agk-session-stop": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./scripts/hooks/session-stop.cjs",
+        "timeout": 5
+      }
+    ]
+  }
+}
