@@ -47,4 +47,6 @@ Skill là hướng dẫn cho mô hình. Một số tác vụ yêu cầu công c�
 
 ## Tài liệu
 
+[Bảng tra công cụ và tích hợp ngoài](docs/workflows.md)
+
 [Cấu hình](docs/configuration.md) · [Dashboard](docs/dashboard.md) · [Cập nhật và khôi phục](docs/update-rollback.md) · [Quyền riêng tư](docs/privacy.md) · [Nguồn dự án](NOTICE.md)

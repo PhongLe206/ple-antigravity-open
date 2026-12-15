@@ -183,9 +183,22 @@ def run(args):
                 dest.mkdir()
                 for i in chosen:
                     pdf[i].render(scale=1.5).to_pil().save(dest / f"page-{i+1}.png")
-        elif cmd in ("split", "merge", "fill"):
+        elif cmd in ("split", "merge", "fill", "annotate"):
             writer = PdfWriter()
-            if cmd == "fill":
+            if cmd == "annotate":
+                from pypdf.annotations import FreeText
+                writer.clone_document_from_reader(reader)
+                if not isinstance(data, list) or not data:
+                    raise ValueError("Supply a list of page, rect and text entries")
+                for item in data:
+                    page = select(str(item["page"]), len(reader.pages))[0]
+                    box = reader.pages[page].cropbox
+                    x0, y0, x1, y1 = item["rect"]
+                    if not (box.left <= x0 < x1 <= box.right and box.bottom <= y0 < y1 <= box.top):
+                        raise ValueError("Annotation outside page")
+                    writer.add_annotation(page_number=page, annotation=FreeText(
+                        text=item["text"], rect=(x0, y0, x1, y1), border_color=None))
+            elif cmd == "fill":
                 if not data or set(data) - set(reader.get_fields() or {}):
                     raise ValueError("Unknown or empty form field selection")
                 writer.clone_document_from_reader(reader)
@@ -222,7 +235,14 @@ def run(args):
                 if ext == ".docx":
                     return {"paragraphs": [p.text for p in paragraphs(doc)]}
                 return {"slides": [[p.text for p in slide_paragraphs(s)] for s in doc.slides]}
-            if cmd == "reorder" and ext == ".pptx":
+            if cmd == "comment" and ext == ".docx":
+                if not args.find or not args.with_text:
+                    raise ValueError("Specify --find and --with-text")
+                match = next((p for p in paragraphs(doc) if args.find in p.text and p.runs), None)
+                if match is None:
+                    raise ValueError("Paragraph not found")
+                doc.add_comment(match.runs, text=args.with_text, author="Ple Review")
+            elif cmd == "reorder" and ext == ".pptx":
                 order = select(args.pages, len(doc.slides))
                 if sorted(order) != list(range(len(doc.slides))):
                     raise ValueError("Specify each slide exactly once")
@@ -243,7 +263,7 @@ def run(args):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("action", choices="create inspect replace patch reorder split merge fill render recalc convert".split())
+    cli.add_argument("action", choices="create inspect replace comment patch reorder split merge fill annotate render recalc convert".split())
     cli.add_argument("file", type=Path)
     cli.add_argument("extra", nargs="*", type=Path)
     for key in ("output", "data", "font"):

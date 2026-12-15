@@ -37,6 +37,19 @@ class Office(unittest.TestCase):
         self.assertEqual(load_workbook(self.root/"in.xlsx").active["B2"].data_type, "s")
         self.assertEqual(load_workbook(self.root/"out.xlsx").active["B2"].data_type, "f")
 
+    def test_comment(self):
+        from docx import Document
+        self.cli("create","draft.docx",data={"paragraphs":["First draft"]})
+        self.cli("comment","draft.docx","--find","draft","--with-text","OK","--output","review.docx")
+        self.assertEqual(next(iter(Document(self.root/"review.docx").comments)).text,"OK")
+
+    def test_annotate(self):
+        self.cli("create","draft.pdf",data={"title":"Review"})
+        self.cli("annotate","draft.pdf","--output","review.pdf",
+                 data=[{"page":1,"rect":[30,50,180,80],"text":"Check total"}])
+        pdf = PdfReader(self.root/"review.pdf")
+        self.assertEqual(pdf.pages[0]["/Annots"][0].get_object()["/Contents"],"Check total")
+
     def test_slides(self):
         self.cli("create","in.pptx",data={"slides":[{"title":"One"},{"title":"Two","bullets":["Change"]}]})
         self.cli("reorder","in.pptx","--pages","2,1","--output","sorted.pptx")

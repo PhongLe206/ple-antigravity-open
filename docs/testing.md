@@ -5,7 +5,7 @@ Dùng Node.js theo .nvmrc và Python 3.12 trong môi trường ảo. Chạy từ
 ~~~sh
 npm ci --ignore-scripts
 python -m pip install -r catalog/scripts/requirements.txt
-python -m unittest discover -s tests -p "test_*.py"
+python -B -m unittest discover -s tests -p "test_*.py"
 node tools/check-scope.mjs
 node tools/package-release.mjs
 npm test

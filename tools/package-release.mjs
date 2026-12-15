@@ -141,7 +141,7 @@ export function packageRelease() {
     version: manifest.version,
     packageVersion: pkg.version,
     schemaVersion: manifest.schemaVersion,
-    releaseStatus: 'public-preview',
+    releaseStatus: 'public',
     signatureStatus: 'unsigned-no-trusted-key-provided',
     generatedAt: new Date().toISOString(),
     platforms: {
