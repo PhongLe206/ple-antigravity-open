@@ -5,7 +5,7 @@
 ```bash
 node bin/agk.mjs update \
   --workspace /duong-dan/du-an \
-  --from ./antigravity-kit-1.0-plugin.zip \
+  --from ./antigravity-kit-2.0-plugin.zip \
   --sha256 <SHA256_HEX> \
   --apply
 ```

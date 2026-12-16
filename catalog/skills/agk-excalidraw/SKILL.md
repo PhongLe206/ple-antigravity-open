@@ -11,3 +11,9 @@ Map concepts to labeled shapes in a grid. Give each element a stable ID and bind
 ## Verify the result
 
 Reopen the scene, move one connected node and check that edges follow. Review exported SVG for clipped labels and crossed connectors.
+
+From the plugin root, adjust the paths or server endpoint and inspect the tool help before running this example.
+
+~~~sh
+python scripts/studio.py diagram exported.svg --output png
+~~~

@@ -11,3 +11,9 @@ Start with the authorized incident timeline and trusted advisories. Normalize ti
 ## Verify the result
 
 Describe affected business processes, remediation priorities and gaps. Export the brief with the document tool using a source list and dates.
+
+From the plugin root, adjust the paths or server endpoint and inspect the tool help before running this example.
+
+~~~sh
+python scripts/report.py reviewed.json brief.docx
+~~~

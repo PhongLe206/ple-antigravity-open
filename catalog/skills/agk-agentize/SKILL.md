@@ -1,13 +1,17 @@
 ---
 name: agk-agentize
-description: "Turn a repeated operation into a reusable agent"
+description: "Expose existing application logic as a CLI or an agent tool"
 category: engineering
 keywords: ["agentize"]
 ---
-# Turn a repeated operation into a reusable agent
+# Expose existing application logic as a CLI or an agent tool
 
-Run a representative case manually. Separate observations, decisions and irreversible steps. Define a narrow input schema, allowed tools, cost ceiling and stopping condition. Save the agent with a unique role and a concrete output example.
+## Local procedure
 
-## Verify the result
+From the plugin root, use the following example with your own paths.
 
-Replay success, missing input and tool outage cases. Check that retries do not duplicate external actions.
+~~~sh
+python scripts/author.py agentize ./project --function app:handle
+~~~
+
+Map one public function to a single JSON input and JSON output. Keep authentication and validation in the application. Generate the wrapper for a trusted Python callable and test it on stdin, including malformed input and failures. For another runtime use its argument parser and preserve the contract. Document exit codes and publish a tool schema only after testing.

@@ -11,3 +11,9 @@ Confirm the target project, device and available service quota. Describe informa
 ## Verify the result
 
 Compare the export to the preview and check filenames, accessible labels and mobile breakpoints. Explain if the service is unavailable.
+
+From the plugin root, adjust the paths or server endpoint and inspect the tool help before running this example.
+
+~~~sh
+python scripts/connect.py mcp --url https://example.org/mcp
+~~~

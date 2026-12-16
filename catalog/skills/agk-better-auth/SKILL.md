@@ -11,3 +11,13 @@ Inspect the framework adapter, database driver and installed versions. Map callb
 ## Verify the result
 
 Run the provider sandbox through sign-in, expired session, explicit revocation and sign-out. Ensure server routes enforce ownership.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/devtools.py auth
+~~~
+
+Inspect generated schema changes and verify migration compatibility. Commands preview changes by default. Review them before adding --apply.

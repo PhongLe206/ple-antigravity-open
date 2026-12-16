@@ -11,3 +11,13 @@ Isolate the change in a worktree, agree on acceptance examples and implement one
 ## Verify the result
 
 Summarize check results, approval state and release readiness. Keep rollback instructions with the handoff.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/flow.py start --route vibe --goal "Resolve issue"
+~~~
+
+Include issue ID and acceptance criteria. Capture the checkout revision, branch and test output. Record the pull request URL, checks and rollout result before closing the release step.

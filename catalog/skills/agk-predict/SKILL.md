@@ -1,13 +1,17 @@
 ---
 name: agk-predict
-description: "Estimate delivery risk and likely completion dates"
+description: "Review a proposed change through five expert perspectives"
 category: engineering
 keywords: ["predict"]
 ---
-# Estimate delivery risk and likely completion dates
+# Review a proposed change through five expert perspectives
 
-Use completed comparable items to estimate throughput. Separate planned interruptions from unplanned variance. Provide a central estimate and a conservative range with units and assumptions.
+## Local procedure
 
-## Verify the result
+From the plugin root, use the following example with your own paths.
 
-Backtest against a finished period. State the trigger for updating the forecast and avoid unsupported precision.
+~~~sh
+python scripts/flow.py predict --goal "Change the API"
+~~~
+
+Collect independent product, architecture, security, quality and operations reviews. Have each challenge one assumption from another review. Record votes and reasons in JSON. Add --responses votes.json to aggregate. Resolve vetoes and report unanswered questions before implementation.

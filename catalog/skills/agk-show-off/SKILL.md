@@ -1,13 +1,17 @@
 ---
 name: agk-show-off
-description: "Capture a concise product walkthrough"
-category: creative
-keywords: ["show off"]
+description: "Create a self-contained HTML showcase with local screenshots"
+category: engineering
+keywords: ["show-off"]
 ---
-# Capture a concise product walkthrough
+# Create a self-contained HTML showcase with local screenshots
 
-Choose a realistic success story and prepare a clean account with synthetic data. Capture the initial state, decisive action and visible result at a fixed viewport. Use short captions and crop out private UI.
+## Local procedure
 
-## Verify the result
+From the plugin root, use the following example with your own paths.
 
-Replay without sound, check readability and remove frames with irrelevant notifications. Include a still preview and final duration.
+~~~sh
+python scripts/studio.py showcase first.png second.png --subject "Project" --theme portfolio --output gallery.html
+~~~
+
+Choose a theme and capture local HTML sections with studio.py capture page.html --output shots. Arrange the images in narrative order. Inspect the gallery offline and check for confidential data and missing images before publishing.

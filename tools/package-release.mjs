@@ -102,33 +102,33 @@ export function packageRelease() {
   fs.mkdirSync(distDir, { recursive: true })
   cleanStaleTempArtifacts()
 
-  const fullZipPath = path.join(distDir, 'antigravity-kit-1.0.zip')
-  const pluginZipPath = path.join(distDir, 'antigravity-kit-1.0-plugin.zip')
-  const releaseNotesDest = path.join(distDir, 'release-notes-1.0.md')
-  const manifestOutPath = path.join(distDir, 'antigravity-kit-1.0-manifest.json')
+  const fullZipPath = path.join(distDir, 'antigravity-kit-2.0.zip')
+  const pluginZipPath = path.join(distDir, 'antigravity-kit-2.0-plugin.zip')
+  const releaseNotesDest = path.join(distDir, 'release-notes-2.0.md')
+  const manifestOutPath = path.join(distDir, 'antigravity-kit-2.0-manifest.json')
   const checksumsPath = path.join(distDir, 'SHA256SUMS.txt')
 
   const fullEntries = collectFullDistributionEntries()
   const fullZipMeta = createZip(fullEntries, fullZipPath)
   const pluginMeta = buildPluginZip(pluginZipPath)
 
-  fs.copyFileSync(path.join(kitRoot, 'docs', 'release-notes-1.0.md'), releaseNotesDest)
+  fs.copyFileSync(path.join(kitRoot, 'docs', 'release-notes-2.0.md'), releaseNotesDest)
 
   const artifacts = {
-    'antigravity-kit-1.0.zip': {
+    'antigravity-kit-2.0.zip': {
       kind: 'full-distribution',
       bytes: fs.statSync(fullZipPath).size,
       entries: fullZipMeta.entries,
       sha256: sha256File(fullZipPath)
     },
-    'antigravity-kit-1.0-plugin.zip': {
+    'antigravity-kit-2.0-plugin.zip': {
       kind: 'native-antigravity-plugin',
       bytes: fs.statSync(pluginZipPath).size,
       entries: pluginMeta.entriesCount,
       skills: pluginMeta.selectedSkills,
       sha256: sha256File(pluginZipPath)
     },
-    'release-notes-1.0.md': {
+    'release-notes-2.0.md': {
       kind: 'release-notes',
       bytes: fs.statSync(releaseNotesDest).size,
       sha256: sha256File(releaseNotesDest)
@@ -162,10 +162,10 @@ export function packageRelease() {
   fs.writeFileSync(manifestOutPath, JSON.stringify(releaseManifest, null, 2) + '\n', 'utf8')
 
   const sumFiles = [
-    'antigravity-kit-1.0.zip',
-    'antigravity-kit-1.0-plugin.zip',
-    'antigravity-kit-1.0-manifest.json',
-    'release-notes-1.0.md'
+    'antigravity-kit-2.0.zip',
+    'antigravity-kit-2.0-plugin.zip',
+    'antigravity-kit-2.0-manifest.json',
+    'release-notes-2.0.md'
   ]
   const sumLines = sumFiles.map((name) => `${sha256File(path.join(distDir, name)).toLowerCase()}  ${name}`)
   fs.writeFileSync(checksumsPath, sumLines.join('\n') + '\n', 'utf8')

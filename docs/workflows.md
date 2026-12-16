@@ -1,3 +1,7 @@
+# Bổ sung từ v2.0
+
+Ưu tiên [hướng dẫn công cụ mới](release-notes-2.0.md) cho thao tác sửa đổi Word, trình duyệt, MCP và các adapter CLI. Các ví dụ bên dưới là giao diện cơ bản của phiên bản đầu.
+
 # Chọn công cụ theo tác vụ
 
 Các đường dẫn dưới đây tính từ thư mục plugin (hoặc `catalog/` trong bản CLI). Chạy `python scripts/FILE.py --help` để xem tham số. Công cụ Python không tự gọi API hay tải dữ liệu dự án lên mạng.

@@ -11,3 +11,13 @@ Identify the installed package version and canonical publisher. Resolve its docu
 ## Verify the result
 
 Quote signatures accurately, link to the matching release and run a minimal example. Flag any mismatch with the installed version.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/connect.py docs --url https://example.org/llms.txt
+~~~
+
+Save the trusted index locally and filter links with fieldwork.py docs.

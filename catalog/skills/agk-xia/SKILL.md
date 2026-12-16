@@ -1,13 +1,17 @@
 ---
 name: agk-xia
-description: "Survey the current project and suggest an actionable handoff"
+description: "Compare and port a feature between codebases"
 category: engineering
 keywords: ["xia"]
 ---
-# Survey the current project and suggest an actionable handoff
+# Compare and port a feature between codebases
 
-Read the current goal, changed paths, test status and release blockers. Connect unfinished tasks to the smallest relevant project command and owner.
+## Local procedure
 
-## Verify the result
+From the plugin root, use the following example with your own paths.
 
-Provide a brief handoff with evidence, risks and a single recommended next step. Identify any state that could not be checked.
+~~~sh
+python scripts/flow.py compare --source ../upstream --goal FeatureName
+~~~
+
+Use a trusted local checkout of the source revision. Trace the source and target APIs, tests, dependencies and permission boundaries. Choose compare, adapt or reimplement. Check redistribution rights before reusing code. Write behavioral tests at the target boundary, implement in the target stack and compare results on the same fixtures.

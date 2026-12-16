@@ -11,3 +11,13 @@ Reproduce with the same lock file and flags as CI. Work from the earliest action
 ## Verify the result
 
 Re-run the original failing command without suppressing diagnostics. Test the nearest unaffected caller and an invalid input.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/flow.py start --route fix --goal "Reproduce issue"
+~~~
+
+Block the task if reproduction is missing. Record the failing case, root cause, fix and evidence after re-running.

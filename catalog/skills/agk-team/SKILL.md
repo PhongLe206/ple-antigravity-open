@@ -11,3 +11,13 @@ Split the goal by independent outputs. Define ownership boundaries, shared inter
 ## Verify the result
 
 Check each output against the contract, reconcile conflicts in one integration pass and run cross-component tests.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/flow.py assign --owner reviewer --evidence "Review scope"
+~~~
+
+Use separate state paths for concurrent streams. Coordinate disjoint ownership and review the merged result.

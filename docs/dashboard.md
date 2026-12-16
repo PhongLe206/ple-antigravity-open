@@ -31,6 +31,6 @@ node bin/agk.mjs dashboard --workspace /duong-dan/du-an --serve --port 3456
 
 `dashboard/server.mjs` từ chối mọi địa chỉ không thuộc loopback (`127.0.0.1`, `localhost`, `::1`), chỉ chấp nhận phương thức `GET` (trả HTTP `405` cho `POST`/method ghi khác) với các endpoint:
 - `GET /` và `GET /plans` — Giao diện Dashboard HTML
-- `GET /api/health` — `{ ok: true, service: "plans-dashboard", product: "Ple Antigravity Open", version: "1.0" }`
+- `GET /api/health` — `{ ok: true, service: "plans-dashboard", product: "Ple Antigravity Open", version: "2.0" }`
 - `GET /api/plans` — Dữ liệu các bản kế hoạch trong workspace
 - `GET /api/snapshot` — Dữ liệu snapshot JSON đã khử nhạy cảm

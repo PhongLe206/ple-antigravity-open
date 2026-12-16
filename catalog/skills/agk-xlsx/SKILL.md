@@ -11,3 +11,13 @@ From the plugin root run python scripts/office.py create data.xlsx --data rows.j
 ## Verify the result
 
 Read formulas and cached values separately. Check totals, blanks, dates and number formats. Prevent untrusted text from becoming active formulas.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/docplus.py errors computed.xlsx
+~~~
+
+Recalculate first. Validate the list of cached error values against the source cells.

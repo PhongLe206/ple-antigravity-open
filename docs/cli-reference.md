@@ -10,7 +10,7 @@ node bin/agk.mjs <command> [subcommand] [options]
 
 | Lệnh | Tham số chính | Tác dụng |
 |---|---|---|
-| `agk --version` (`-v`) | `[--json]` | In phiên bản (`1.0`) |
+| `agk --version` (`-v`) | `[--json]` | In phiên bản (`2.0`) |
 | `agk --help` (`-h`) | — | In hướng dẫn sử dụng |
 | `agk init` | `[--workspace PATH] [--profile NAME] [--platform local\|antigravity] [--apply] [--force]` | Khởi tạo `.agk/config.json` & `.agk/config.base.json` |
 | `agk install` | `--workspace PATH [--profile NAME] [--platform NAME] [--scope workspace\|user] [--from ZIP] [--sha256 HEX] [--signature SIG] [--trusted-key PEM]... [--apply] [--dry-run]` | Render hoặc bung bundle vào `.agk/plugin/` (và `.agents/plugins/antigravity-kit` nếu `platform=antigravity`) |

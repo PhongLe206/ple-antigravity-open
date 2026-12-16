@@ -29,7 +29,7 @@ function makeGitWorkspace(t) {
 test('cli version, help, and argument validation', () => {
   const ver = runCli(['--version'])
   assert.equal(ver.status, 0)
-  assert.equal(ver.stdout.trim(), '1.0')
+  assert.equal(ver.stdout.trim(), '2.0')
 
   const help = runCli(['--help'])
   assert.equal(help.status, 0)

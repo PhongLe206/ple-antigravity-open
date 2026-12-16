@@ -10,12 +10,12 @@ import { kitRoot } from '../core/scope.mjs'
 
 test('release ZIP archives satisfy inclusion, metadata, license, CRC-32, and SHA256SUMS integrity', (t) => {
   const distDir = path.join(kitRoot, 'dist')
-  const fullZip = path.join(distDir, 'antigravity-kit-1.0.zip')
-  const pluginZip = path.join(distDir, 'antigravity-kit-1.0-plugin.zip')
+  const fullZip = path.join(distDir, 'antigravity-kit-2.0.zip')
+  const pluginZip = path.join(distDir, 'antigravity-kit-2.0-plugin.zip')
   const sumsPath = path.join(distDir, 'SHA256SUMS.txt')
 
-  assert.ok(fs.existsSync(fullZip), 'Missing dist/antigravity-kit-1.0.zip')
-  assert.ok(fs.existsSync(pluginZip), 'Missing dist/antigravity-kit-1.0-plugin.zip')
+  assert.ok(fs.existsSync(fullZip), 'Missing dist/antigravity-kit-2.0.zip')
+  assert.ok(fs.existsSync(pluginZip), 'Missing dist/antigravity-kit-2.0-plugin.zip')
   assert.ok(fs.existsSync(sumsPath), 'Missing dist/SHA256SUMS.txt')
 
   // Verify SHA256SUMS matches disk files

@@ -1,7 +1,7 @@
 # Skill catalog
 
 - [agk-agent-browser](../catalog/skills/agk-agent-browser/SKILL.md) — Navigate a site and verify a browser task
-- [agk-agentize](../catalog/skills/agk-agentize/SKILL.md) — Turn a repeated operation into a reusable agent
+- [agk-agentize](../catalog/skills/agk-agentize/SKILL.md) — Expose existing application logic as a CLI or an agent tool
 - [agk-ask](../catalog/skills/agk-ask/SKILL.md) — Answer a question about how a project works
 - [agk-autoresearch](../catalog/skills/agk-autoresearch/SKILL.md) — Run a bounded series of experiments
 - [agk-backend-development](../catalog/skills/agk-backend-development/SKILL.md) — Build REST API endpoints, NestJS services and JWT auth
@@ -35,7 +35,7 @@
 - [agk-payment-integration](../catalog/skills/agk-payment-integration/SKILL.md) — Integrate checkout and verified payment notifications
 - [agk-plan](../catalog/skills/agk-plan/SKILL.md) — Plan implementation phases, architecture and a roadmap
 - [agk-plans-kanban](../catalog/skills/agk-plans-kanban/SKILL.md) — Visualize project plans and phase status
-- [agk-predict](../catalog/skills/agk-predict/SKILL.md) — Estimate delivery risk and likely completion dates
+- [agk-predict](../catalog/skills/agk-predict/SKILL.md) — Review a proposed change through five expert perspectives
 - [agk-problem-solving](../catalog/skills/agk-problem-solving/SKILL.md) — Break a difficult problem into falsifiable questions
 - [agk-project-management](../catalog/skills/agk-project-management/SKILL.md) — Coordinate scope, owners and milestones
 - [agk-project-organization](../catalog/skills/agk-project-organization/SKILL.md) — Organize a codebase and its supporting files
@@ -60,7 +60,7 @@
 - [agk-web-frameworks](../catalog/skills/agk-web-frameworks/SKILL.md) — Set up Next.js, server rendering or a monorepo
 - [agk-web-testing](../catalog/skills/agk-web-testing/SKILL.md) — Run Playwright web tests, visual regression and a11y checks
 - [agk-worktree](../catalog/skills/agk-worktree/SKILL.md) — Manage isolated Git working trees
-- [agk-xia](../catalog/skills/agk-xia/SKILL.md) — Survey the current project and suggest an actionable handoff
+- [agk-xia](../catalog/skills/agk-xia/SKILL.md) — Compare and port a feature between codebases
 - [agk-ai-artist](../catalog/skills/agk-ai-artist/SKILL.md) — Prepare a visual brief and generate original artwork
 - [agk-ai-multimodal](../catalog/skills/agk-ai-multimodal/SKILL.md) — Analyze mixed images, audio, documents and video
 - [agk-copywriting](../catalog/skills/agk-copywriting/SKILL.md) — Write product copy for a specific audience and channel
@@ -79,7 +79,7 @@
 - [agk-preview](../catalog/skills/agk-preview/SKILL.md) — Preview a change locally and communicate its effect
 - [agk-remotion](../catalog/skills/agk-remotion/SKILL.md) — Render a React composition with Remotion
 - [agk-shader](../catalog/skills/agk-shader/SKILL.md) — Implement and profile a GPU shader
-- [agk-show-off](../catalog/skills/agk-show-off/SKILL.md) — Capture a concise product walkthrough
+- [agk-show-off](../catalog/skills/agk-show-off/SKILL.md) — Create a self-contained HTML showcase with local screenshots
 - [agk-stitch](../catalog/skills/agk-stitch/SKILL.md) — Turn a design brief into a Stitch screen and export
 - [agk-tanstack](../catalog/skills/agk-tanstack/SKILL.md) — Integrate TanStack Query, Router or Table
 - [agk-tech-graph](../catalog/skills/agk-tech-graph/SKILL.md) — Draw a technical architecture or dependency graph

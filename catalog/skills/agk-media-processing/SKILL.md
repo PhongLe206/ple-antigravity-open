@@ -11,3 +11,13 @@ Record input dimensions, codec, frame rate and orientation. For images use scrip
 ## Verify the result
 
 Reopen each result, verify aspect ratio and duration, compare quality and file size and keep originals intact.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/studio.py resize photo.png other.png --output small
+~~~
+
+Use video for FFmpeg encoding or cutout with rembg. Test on a short sample before batch work.

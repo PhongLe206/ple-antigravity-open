@@ -11,3 +11,13 @@ Inspect the workspace manifest, routing model and deployment runtime. Place serv
 ## Verify the result
 
 Run a production build, navigate directly to a nested route and verify hydration, cache refresh and error fallback.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/devtools.py next --arg demo
+~~~
+
+Run turbo in an isolated checkout before migrating a monorepo. Commands preview changes by default. Review them before adding --apply.

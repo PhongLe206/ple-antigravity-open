@@ -11,3 +11,13 @@ Specify subject, framing, lighting, palette, aspect ratio and constraints on tex
 ## Verify the result
 
 Review composition at thumbnail size and inspect typography and edges at full resolution. Deliver a named export and note any unresolved artifacts.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/studio.py brief --shot product --theme retail --subject "Watch"
+~~~
+
+Compare at least two framing options. Pass the selected prompt to the connected image service.

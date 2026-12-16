@@ -11,3 +11,13 @@ Read git status, recent log, worktree list and agk plan status. Group work by br
 ## Verify the result
 
 Link each claim to a commit or plan item. List the next concrete step for each active branch without modifying files.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/flow.py handoff
+~~~
+
+Rank unresolved conflicts and failing builds ahead of unfinished tasks. Identify owner and next action.

@@ -1,6 +1,8 @@
 <img src="catalog/assets/logo.png" alt="" width="84">
 
-# Ple Antigravity Open
+# Ple Antigravity Open 2.0
+
+[Hướng dẫn v2.0 và các tiện ích mới](docs/release-notes-2.0.md)
 
 [PhongLe206](https://github.com/PhongLe206) phát triển và duy trì dự án này. Dùng CLI `agk` để chọn bộ kỹ năng, cài plugin vào dự án, quản lý kế hoạch và xuất báo cáo cục bộ.
 
@@ -11,7 +13,7 @@
 
 Cần Git, Node.js và npm. CI dùng Node.js 24.24.0. Chọn **một** cách lấy bản cài.
 
-- Giải nén `antigravity-kit-1.0.zip` rồi mở terminal tại thư mục chứa `package.json`. Bản `-plugin.zip` chỉ chứa plugin đã dựng cho Antigravity.
+- Giải nén `antigravity-kit-2.0.zip` rồi mở terminal tại thư mục chứa `package.json`. Bản `-plugin.zip` chỉ chứa plugin đã dựng cho Antigravity.
 - Hoặc tải mã nguồn bằng `git clone https://github.com/PhongLe206/ple-antigravity-open.git` và chạy `cd ple-antigravity-open`.
 
 Cài thư viện và kiểm tra danh mục.
@@ -43,7 +45,7 @@ Có thể thay `antigravity` bằng `local` để làm việc không cần tích
 | Quản lý | Kế hoạch theo giai đoạn, dashboard HTML chạy ngoại tuyến và máy chủ loopback |
 | Tài liệu | [Công cụ Python](docs/utilities.md) cho DOCX, XLSX, PPTX, PDF và xử lý tệp dự án |
 
-Skill là hướng dẫn cho mô hình. Một số tác vụ yêu cầu công cụ bên ngoài, tài khoản dịch vụ hoặc API riêng. Các ví dụ chạy bằng CLI và các ca kiểm thử tự động có trong [hướng dẫn kiểm thử](docs/testing.md). Xem [phạm vi bản phát hành](docs/release-notes-1.0.md) trước khi dùng trong dự án thực.
+Skill là hướng dẫn cho mô hình. Một số tác vụ yêu cầu công cụ bên ngoài, tài khoản dịch vụ hoặc API riêng. Các ví dụ chạy bằng CLI và các ca kiểm thử tự động có trong [hướng dẫn kiểm thử](docs/testing.md). Xem [phạm vi bản phát hành](docs/release-notes-2.0.md) trước khi dùng trong dự án thực.
 
 ## Tài liệu
 

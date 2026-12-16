@@ -117,7 +117,7 @@ export function buildRegistry(workspace = process.cwd(), { profile = 'full' } = 
     records.push({
       id,
       name: meta.name || id,
-      version: String(meta.metadata?.version || '1.0.0'),
+      version: String(meta.metadata?.version || '2.0.0'),
       description: String(meta.description || ''),
       category: String(meta.category || 'utilities'),
       tags: Array.isArray(meta.keywords) ? meta.keywords : [],

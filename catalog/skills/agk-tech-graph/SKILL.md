@@ -11,3 +11,13 @@ Collect verified nodes and classify edges as calls, data transfer or ownership. 
 ## Verify the result
 
 Inspect each edge in a representative critical path and export a legible SVG or Mermaid source with a legend.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/studio.py diagram graph.svg --output images
+~~~
+
+Check SVG structure first and compare the PNG with the source.

@@ -11,3 +11,19 @@ Start an isolated app fixture, seed deterministic data and use role-based locato
 ## Verify the result
 
 Compare traces and snapshots, record browser and viewport and review visual changes before accepting a new baseline.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/devtools.py test-report --path report.json
+~~~
+
+Use the Playwright JSON reporter. Inspect flaky retries and traces before changing baselines. Commands preview changes by default. Review them before adding --apply.
+
+From the plugin root, adjust the paths or server endpoint and inspect the tool help before running this example.
+
+~~~sh
+python scripts/devtools.py playwright
+~~~

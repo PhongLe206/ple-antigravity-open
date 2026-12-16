@@ -11,3 +11,13 @@ Run python scripts/office.py create deck.pptx --data deck.json from the plugin r
 ## Verify the result
 
 Reopen the output, compare titles by slide and render a PDF preview for overlaps, font fallback and clipped content. Keep originals for unsupported object types.
+
+## Local procedure
+
+From the plugin root, use the following example with your own paths.
+
+~~~sh
+python scripts/docplus.py slides outline.html --output talk.pptx
+~~~
+
+Use h1 or h2 as slide breaks and p or li as content. Render thumbnails to inspect text flow.

@@ -6,3 +6,6 @@ reportlab>=4.4,<6
 pypdfium2>=4.30,<6
 Pillow>=11,<14
 defusedxml>=0.7.1,<1
+
+mcp>=1.12,<2
+pdfplumber>=0.11,<1
