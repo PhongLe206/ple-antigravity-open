@@ -11,7 +11,18 @@ class VersionTwo(unittest.TestCase):
     def setUp(self):
         t=tempfile.TemporaryDirectory()
         self.addCleanup(t.cleanup)
-        self.root=Path(t.name)
+        # macOS exposes the system temporary directory via /var -> /private/var.
+        self.root=Path(t.name).resolve()
+
+    def test_linked_state(self):
+        # Exercise the refusal even on Windows hosts without symlink privileges.
+        from unittest.mock import patch
+        state=self.root/"state.json"
+        with patch.object(Path,"is_symlink",return_value=True):
+            with self.assertRaisesRegex(ValueError,"linked state directory"):
+                with flow.transaction(state):
+                    self.fail("A linked directory was accepted")
+        self.assertFalse(state.exists())
 
     def test_resume(self):
         s=flow.build("auto","Fix a bug")
