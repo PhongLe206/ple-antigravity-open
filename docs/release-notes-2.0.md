@@ -48,3 +48,8 @@ Chỉ thêm --apply sau khi kiểm tra lệnh, tài khoản, đích gửi và n�
 ## Giới hạn
 
 Đây là triển khai mới. Các tệp tham khảo và dữ liệu mẫu cũ không đi kèm. Thư viện thiết kế có 10 theme và 8 bố cục ảnh. HTML sang slide chỉ đọc cấu trúc nội dung. CLI workflow quản lý các bước, agent thực hiện công việc chuyên môn. Kiểm thử tự động sử dụng dữ liệu mẫu và MCP cục bộ. Không suy rộng kết quả sang API có phí, môi trường production hoặc toàn bộ hành vi của các phiên bản khác. Các ZIP có checksum, chưa ký số.
+
+
+## Thí nghiệm và tra cứu
+
+Dùng `experiment.py params.json scores.json --repeats 3 --seconds 120 --apply --runner python evaluator.py` với danh sách JSON các bộ tham số. Chương trình đánh giá đọc params và seed qua stdin, trả JSON có score. Thêm --maximize trước --runner nếu tối ưu điểm cao. Dùng `knowledge.py index.db --files guide.md app.py` và `knowledge.py index.db --query SYMBOL` để tra cứu văn bản và liên kết nội bộ. Giữ cơ sở dữ liệu riêng tư vì có lưu nội dung gốc.

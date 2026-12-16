@@ -11,3 +11,7 @@ Collect approved claims, audience intent, voice examples and length limits. Draf
 ## Verify the result
 
 Read the copy in context, check each claim and link and remove unsupported urgency or invented proof.
+
+## Practical checks
+
+Use workspace.py style sample.txt voice.json to measure sentence length and headings. Produce three variants addressing a user problem, a concrete outcome and a verified proof point. For email pair subject and preheader without repeating the same claim.

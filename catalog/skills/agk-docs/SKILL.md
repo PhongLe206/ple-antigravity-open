@@ -11,3 +11,7 @@ List affected entry points, configuration defaults and public examples. Run the 
 ## Verify the result
 
 Check local links, examples and version labels. Remove obsolete instructions only after confirming their replacement.
+
+## Practical checks
+
+Inventory guides with workspace.py index . docs-index.txt. For initial documentation prioritize setup, runtime data flow and operational recovery. When updating, version breaking changes and test all modified snippets on a fresh checkout.

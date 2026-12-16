@@ -11,3 +11,7 @@ Choose the lightest matching renderer. For Markdown use scripts/workspace.py rea
 ## Verify the result
 
 Verify the preview reads the current files, inspect a narrow viewport and share the local path or URL with the process lifetime.
+
+## Multi-file preview
+
+Use reader.py one.md two.md to navigate trusted local chapters, docplus.py thumbnails slides.pptx --output pages for a contact review, and studio.py showcase pages/001.png pages/002.png --output index.html for an offline review page. Open the final file without network access and inspect text and cropping before sharing.

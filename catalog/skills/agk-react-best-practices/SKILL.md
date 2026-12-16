@@ -11,3 +11,7 @@ Measure a slow interaction with the profiler and inspect its dependency graph. R
 ## Verify the result
 
 Compare equivalent production builds and interaction traces. Verify focus, hydration and state preservation.
+
+## Practical checks
+
+Compare server and client boundaries before introducing memoization. Start independent reads concurrently, defer nonessential bundles and avoid high-frequency updates in shared context. Measure the same representative interaction in production builds.

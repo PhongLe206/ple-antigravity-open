@@ -22,6 +22,8 @@ def validate(folder):
 
 def package(folder,output):
     validate(folder)
+    if not output or output.suffix.lower()!=".zip":
+        raise ValueError("Use --output NAME.zip")
     with ZipFile(output,"x",ZIP_DEFLATED) as z:
         for path in sorted(folder.rglob("*")):
             rel=path.relative_to(folder)

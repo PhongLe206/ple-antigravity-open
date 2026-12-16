@@ -28,7 +28,7 @@
 - [agk-google-adk-python](../catalog/skills/agk-google-adk-python/SKILL.md) — Build a Python agent with Google ADK
 - [agk-graphify](../catalog/skills/agk-graphify/SKILL.md) — Build a navigable map of source files and imports
 - [agk-llms](../catalog/skills/agk-llms/SKILL.md) — Generate an llms.txt documentation index
-- [agk-loop](../catalog/skills/agk-loop/SKILL.md) — Repeat a check until a defined outcome
+- [agk-loop](../catalog/skills/agk-loop/SKILL.md) — Optimize candidates with repeated measurements or repeat a bounded check
 - [agk-mcp-builder](../catalog/skills/agk-mcp-builder/SKILL.md) — Design and test a Model Context Protocol service
 - [agk-mintlify](../catalog/skills/agk-mintlify/SKILL.md) — Maintain Mintlify MDX navigation, docs.json and OpenAPI pages
 - [agk-mobile-development](../catalog/skills/agk-mobile-development/SKILL.md) — Implement an accessible mobile application flow

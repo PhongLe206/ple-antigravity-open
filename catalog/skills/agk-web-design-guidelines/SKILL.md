@@ -11,3 +11,7 @@ Review semantics, heading order, skip links, labels and focus restoration. Try k
 ## Verify the result
 
 For each issue provide the affected control, reproduction steps and a measurable fix. Retest both success and validation error flows.
+
+## Practical checks
+
+Review heading structure, visible focus, text resizing, contrast, orientation and pointer target spacing. Navigate from the first interactive element to the last without a mouse and confirm error recovery with assistive technology.

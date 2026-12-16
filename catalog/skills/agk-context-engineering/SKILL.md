@@ -11,3 +11,7 @@ Measure input by source. Keep user constraints, safety rules, pending decisions 
 ## Verify the result
 
 Replay a representative task from the summary and compare decisions and omissions with the baseline. Mark estimates as estimates.
+
+## Practical checks
+
+Run workspace.py context session.txt usage.json and fieldwork.py compression session.txt --compare digest.txt --query "goal,rollback". Reserve room for the final response. Preserve unresolved decisions and exact paths, then remeasure after compressing.

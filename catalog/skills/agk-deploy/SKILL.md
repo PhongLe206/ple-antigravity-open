@@ -11,3 +11,7 @@ Read the deployment manifest, health endpoint and secrets references. Build an i
 ## Verify the result
 
 Compare error rate and latency with baseline before expansion. Record deployed digest, rollback target and verification result.
+
+## Practical checks
+
+Detect deployment targets from manifests and existing CI, prioritizing explicit user settings. For a Workers project inspect devtools.py cloudflare. For containers verify entrypoint, listening port and health check. Record rollback digest before an authorized promotion.

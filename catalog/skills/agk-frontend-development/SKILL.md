@@ -11,3 +11,7 @@ Map URL state, server data and local interaction state separately. Use semantic 
 ## Verify the result
 
 Test keyboard use, slow networks, direct links and back navigation. Check that the most recent query wins a race.
+
+## Practical checks
+
+Separate server state from local form state. In TypeScript model idle, pending, success and failure as distinct cases. Cover disabled submit, late response, stale route and empty filtered results with component tests.

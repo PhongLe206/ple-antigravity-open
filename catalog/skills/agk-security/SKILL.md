@@ -11,3 +11,7 @@ Diagram which identities can access each resource and where untrusted data enter
 ## Verify the result
 
 Document each gap with impact and a remediation. Validate denied operations using synthetic identities in isolated tests.
+
+## Practical checks
+
+For each service boundary inventory identity, integrity, auditability, confidentiality, availability and authorization requirements. Use sanitized design evidence and existing defensive tests. Assign an owner and remediation evidence to each unresolved risk.

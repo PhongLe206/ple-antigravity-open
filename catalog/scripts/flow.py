@@ -79,6 +79,8 @@ def advance(state,action,note,approve=False,owner=None):
 
 @contextmanager
 def transaction(file):
+    if any(p.is_symlink() or (hasattr(p,"is_junction") and p.is_junction()) for p in file.absolute().parents):
+        raise ValueError("Refusing linked state directory")
     file.parent.mkdir(parents=True,exist_ok=True)
     if file.is_symlink():
         raise ValueError("Refusing linked state")

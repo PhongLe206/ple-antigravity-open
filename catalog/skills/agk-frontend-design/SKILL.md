@@ -11,3 +11,7 @@ Sketch the primary path and prioritize the one action each screen must support. 
 ## Verify the result
 
 Review on a phone and wide display. Confirm controls remain discoverable by keyboard, empty states offer a useful action and text can wrap.
+
+## Practical checks
+
+Given a screenshot, measure container widths, spacing rhythm, font hierarchy and content density. Infer narrow breakpoints separately. Compare screenshots at identical viewport sizes, including loading and long translation cases.

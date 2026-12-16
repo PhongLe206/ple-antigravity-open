@@ -11,3 +11,7 @@ Choose the diagram type matching the question. Use stable ASCII node IDs and quo
 ## Verify the result
 
 Render with the target version in strict mode and inspect labels in both light and dark themes. Verify each transition against the source process.
+
+## Practical checks
+
+Use flowchart LR for data flow, sequenceDiagram for ordered requests and stateDiagram-v2 for guarded transitions. For an installed renderer preview devtools.py mermaid --arg=-i --arg chart.mmd --arg=-o --arg chart.svg. Inspect labels and endpoints after rendering.

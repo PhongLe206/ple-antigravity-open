@@ -11,3 +11,7 @@ Inspect the destination, package manager and runtime constraints. Generate a min
 ## Verify the result
 
 Install from a clean checkout, run the smoke test, and write the exact startup command and expected address.
+
+## Practical checks
+
+For a web starter preview devtools.py next --arg demo. Decide database and runtime compatibility before generating files. Capture the first build, development command and health URL. Add a fresh-install CI check before expanding features.

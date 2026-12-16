@@ -11,3 +11,7 @@ Turn the goal into deliverables with owners, due dates and acceptance criteria. 
 ## Verify the result
 
 Reconcile reported status with artifacts, highlight blocked dependencies and provide the next review date.
+
+## Practical checks
+
+Run flow.py board to reconcile pending, blocked and done work with agk plan status. Link owners to dated evidence. Separate completion of implementation from acceptance by the user.

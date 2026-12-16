@@ -11,3 +11,7 @@ Collect canonical public pages, remove duplicate URLs and group by reader task. 
 ## Verify the result
 
 Check relative links from the deployment base, ensure headings are unique and verify key examples remain discoverable.
+
+## Practical checks
+
+Use workspace.py index . llms.txt. Remove drafts, group public pages by intent and verify every URL from the published base. Add a short overview and mark optional background reading separately.

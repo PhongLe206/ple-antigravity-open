@@ -11,3 +11,7 @@ Restrict the review to authorized project files. Run existing static checks and 
 ## Verify the result
 
 Report path, severity, confidence and fix. Verify the remediation through a local regression check and rescan.
+
+## Practical checks
+
+Run approved dependency checks against lock files and review local secret scanner findings without printing values. Classify true positives by reachable component and data exposure. Record the fixed version or mitigation and rerun the checks.

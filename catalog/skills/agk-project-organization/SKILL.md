@@ -11,3 +11,7 @@ Inventory imports, entry points, generated files and build paths. Group by owner
 ## Verify the result
 
 Run builds, tests and link checks after each group. Check case-sensitive paths and paths with spaces.
+
+## Practical checks
+
+Before changing layout use workspace.py graph . imports.mmd. Move one module boundary, update imports and compare graph edges. Verify case sensitivity, package exports and deployment include rules from a clean checkout.

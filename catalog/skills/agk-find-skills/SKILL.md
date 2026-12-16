@@ -11,3 +11,7 @@ Use agk skills list and filter by intended result and input format. Inspect cand
 ## Verify the result
 
 Recommend one primary skill and any necessary dependency. Explain why the selected skill fits using an example input.
+
+## Practical checks
+
+Look for a matching installed skill first. For a trusted external skill inspect provenance, scripts and declared tools in isolation. Use author.py validate PATH for an agk folder, then stage and test its plugin in a disposable workspace before adoption.

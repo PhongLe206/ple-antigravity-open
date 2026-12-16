@@ -11,3 +11,7 @@ Read issue numbers, milestones and current project fields with read-only access 
 ## Verify the result
 
 Check board counts against the issue list and re-read changed items after an authorized update. Leave closed items closed unless reopening was requested.
+
+## Practical checks
+
+Use GitHub issue numbers as stable keys. Read the current milestone and field options before proposing a sync. Show the exact before and after fields, and compare the board with issue status after authorized changes.
